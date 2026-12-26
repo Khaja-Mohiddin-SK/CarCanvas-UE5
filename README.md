@@ -1,34 +1,51 @@
-# Car Canvas
+# Vehicle Configurator
 
-Car Canvas is an interactive vehicle customization project built in Unreal Engine 5.
+Interactive real-time 3D vehicle configurator developed in Unreal Engine 5.
 
-The project demonstrates vehicle customization, Blueprint-based interaction, UI development, camera controls, lighting, and 3D asset integration.
+The project demonstrates Blueprint-based interactions, UI development, paint color switching, camera controls, lighting, and interactive vehicle components
+
+## Opening the Project
+
+This project uses Git LFS for Unreal Engine assets.
+
+### Recommended
+
+1. Install Git and Git LFS.
+2. Run:
+
+```bash
+git lfs install
+git clone https://github.com/Khaja-Mohiddin-SK/Vehicle-Configurator.git
+cd Vehicle-Configurator
+git lfs pull
+```
+3. Open VehicleConfigurator.uproject in Unreal Engine 5.
 
 ## Features
 
-- Real-time vehicle paint customization
+- Real-time vehicle paint color switching
 - Animated left and right doors
 - Headlight controls with emissive lighting
 - Multiple vehicle inspection camera views
 - UMG-based user interface
 - Showroom environment and vehicle-focused lighting
-- Blender-based vehicle asset preparation
+- Vehicle asset adjustments using Blender
 - Mesh separation and pivot correction for interactive components
 
-## Technologies
+## Technologies & Tools
 
 - Unreal Engine 5
 - Blueprints
 - UMG
 - Blender
 - Unreal Material System
-- Git / Git LFS
+- Git LFS
 
 ## Project Overview
 
 The project was created as an interactive automotive visualization application.
 
-Vehicle components and assets were prepared in Blender and Unreal Engine, including mesh cleanup, separation, pivot adjustment, and material configuration.
+Imported 3D vehicle assets were organized and adjusted in Blender and Unreal Engine, including mesh separation, pivot correction, and component setup for interaction.
 
 Blueprints are used to control user interactions such as vehicle color changes, door animations, headlights, and camera switching.
 
@@ -44,64 +61,12 @@ The UI allows the user to:
 - Turn headlights on and off
 - Switch between different vehicle camera views
 
-## Screenshots
+## Asset Note
 
-The screenshots below demonstrate the current Car Canvas project, including the showroom environment, interactive controls, vehicle customization, animated components, headlights, and multiple inspection views.
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="screenshots/Front%20View.png" width="420"><br>
-      <b>Front View</b>
-    </td>
-    <td align="center">
-      <img src="screenshots/Front%20View%20-%20Interactions.png" width="420"><br>
-      <b>Front View Interaction UI</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="screenshots/Right%20View%20-%20door%20open.png" width="420"><br>
-      <b>Door Interaction</b>
-    </td>
-    <td align="center">
-      <img src="screenshots/Headlights.png" width="420"><br>
-      <b>Headlight</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="screenshots/Right%20View.png" width="420"><br>
-      <b>Right View</b>
-    </td>
-    <td align="center">
-      <img src="screenshots/Back%20View.png" width="420"><br>
-      <b>Back View</b>
-    </td>
-  </tr>
-</table>
-
-<!-- Example:
-![Vehicle Configurator](Screenshots/showroom.png)
--->
+The vehicle model and selected environment assets used in this project are third-party assets. My work focused on Unreal Engine integration, Blueprint interactions, UI, material configuration, lighting, camera systems, and adjustments required for interactive components.
 
 ## Demo
 
-A downloadable Windows demo will be available on itch.io.
+Download the Windows build on itch.io:
 
-**itch.io:** Coming soon
-
-## Project Structure
-
-```text
-VehicleConfigurator/
-├── Config/
-├── Content/
-├── VehicleConfigurator.uproject
-├── .gitignore
-├── .gitattributes
-└── README.md
-
-## Model Attribution
-
-The [BMW M8 F92 Coupé Competition model](https://sketchfab.com/3d-models/bmw-m8-f92-coupe-competition-25d5b4f6d13e4217afa09bbf89f8d993) by kevin (ケビン) is licensed under Creative Commons Attribution, as listed on the model page. Car Canvas adapts the model with separate paint and interior meshes, door hinge pivots, a selected set of trim parts, and Unreal Engine materials.
+https://khaja-mohiddin-sk.itch.io/vehicle-configurator
