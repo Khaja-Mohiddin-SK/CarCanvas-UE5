@@ -63,37 +63,27 @@ The UI allows the user to:
 
 ## Screenshots
 
-The screenshots below demonstrate the current Vehicle Configurator, including the showroom environment, interactive controls, paint color switching, animated components, headlights, and multiple inspection views.
+These screenshots show the [Car Canvas Windows demo](https://khaja-mohiddin-sk.itch.io/vehicle-configurator), built with Unreal Engine 5.8. The source in this checkout uses Unreal Engine 5.7.
 
 <table>
   <tr>
     <td align="center">
-      <img src="screenshots/Front%20View.png" width="300"><br>
-      <b>Front View</b>
+      <img src="screenshots/Car-Canvas/01-Crimson-Red.png" alt="Crimson Red coupe in the studio, viewed from the front quarter" width="420"><br>
+      <b>Crimson Red</b>
     </td>
     <td align="center">
-      <img src="screenshots/Front%20View%20-%20Interaction%20UI.png" width="300"><br>
-      <b>Front View Interaction UI</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="screenshots/Right%20View%20-%20door%20%20interaction.png" width="300"><br>
-      <b>Door Interaction</b>
-    </td>
-    <td align="center">
-      <img src="screenshots/Headlights.png" width="300"><br>
-      <b>Headlight</b>
+      <img src="screenshots/Car-Canvas/02-Marina-Blue-Configurator.png" alt="Marina Blue with the paint swatches, door buttons and 360-degree rotation hint" width="420"><br>
+      <b>Marina Blue · 360° controls</b>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="screenshots/Right%20View.png" width="300"><br>
-      <b>Right View</b>
+      <img src="screenshots/Car-Canvas/03-Alpine-White-Interior.png" alt="Rear view in Alpine White with both doors open and the interior trim visible" width="420"><br>
+      <b>Alpine White · Open doors</b>
     </td>
     <td align="center">
-      <img src="screenshots/Back%20View.png" width="300"><br>
-      <b>Back View</b>
+      <img src="screenshots/Car-Canvas/04-Carbon-Black-Headlights.png" alt="Front detail in Carbon Black with the headlights switched on" width="420"><br>
+      <b>Carbon Black · Headlights</b>
     </td>
   </tr>
 </table>
