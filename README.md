@@ -1,6 +1,6 @@
-# Vehicle Configurator
+# Car Canvas
 
-Interactive real-time 3D vehicle configurator developed in Unreal Engine 5.
+Car Canvas is an interactive vehicle customization project built in Unreal Engine 5.
 
 The project demonstrates vehicle customization, Blueprint-based interaction, UI development, camera controls, lighting, and 3D asset integration.
 
@@ -46,7 +46,7 @@ The UI allows the user to:
 
 ## Screenshots
 
-The screenshots below demonstrate the current Vehicle Configurator, including the showroom environment, interactive controls, vehicle customization, animated components, headlights, and multiple inspection views.
+The screenshots below demonstrate the current Car Canvas project, including the showroom environment, interactive controls, vehicle customization, animated components, headlights, and multiple inspection views.
 
 <table>
   <tr>
@@ -101,3 +101,7 @@ VehicleConfigurator/
 ├── .gitignore
 ├── .gitattributes
 └── README.md
+
+## Model Attribution
+
+The [BMW M8 F92 Coupé Competition model](https://sketchfab.com/3d-models/bmw-m8-f92-coupe-competition-25d5b4f6d13e4217afa09bbf89f8d993) by kevin (ケビン) is licensed under Creative Commons Attribution, as listed on the model page. Car Canvas adapts the model with separate paint and interior meshes, door hinge pivots, a selected set of trim parts, and Unreal Engine materials.
