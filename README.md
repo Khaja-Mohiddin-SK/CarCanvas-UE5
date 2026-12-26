@@ -61,33 +61,6 @@ The UI allows the user to:
 - Turn headlights on and off
 - Switch between different vehicle camera views
 
-## Screenshots
-
-These screenshots show the [Car Canvas Windows demo](https://khaja-mohiddin-sk.itch.io/vehicle-configurator), built with Unreal Engine 5.8. The source in this checkout uses Unreal Engine 5.7.
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="screenshots/Car-Canvas/01-Crimson-Red.png" alt="Crimson Red coupe in the studio, viewed from the front quarter" width="420"><br>
-      <b>Crimson Red</b>
-    </td>
-    <td align="center">
-      <img src="screenshots/Car-Canvas/02-Marina-Blue-Configurator.png" alt="Marina Blue with the paint swatches, door buttons and 360-degree rotation hint" width="420"><br>
-      <b>Marina Blue · 360° controls</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="screenshots/Car-Canvas/03-Alpine-White-Interior.png" alt="Rear view in Alpine White with both doors open and the interior trim visible" width="420"><br>
-      <b>Alpine White · Open doors</b>
-    </td>
-    <td align="center">
-      <img src="screenshots/Car-Canvas/04-Carbon-Black-Headlights.png" alt="Front detail in Carbon Black with the headlights switched on" width="420"><br>
-      <b>Carbon Black · Headlights</b>
-    </td>
-  </tr>
-</table>
-
 ## Asset Note
 
 The vehicle model and selected environment assets used in this project are third-party assets. My work focused on Unreal Engine integration, Blueprint interactions, UI, material configuration, lighting, camera systems, and adjustments required for interactive components.
