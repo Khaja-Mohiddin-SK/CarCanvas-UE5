@@ -12,10 +12,10 @@ class VEHICLECONFIGURATOR_API UVehicleConfigDataAsset : public UPrimaryDataAsset
 
 public:
 	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Vehicle")
-	FText VehicleDisplayName = FText::FromString(TEXT("BMW M8 Competition"));
+	FText VehicleDisplayName = FText::FromString(TEXT("GT Coupe Performance"));
 
 	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Vehicle")
-	FText ModelCode = FText::FromString(TEXT("F92"));
+	FText ModelCode = FText::FromString(TEXT("GT-01"));
 
 	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Options")
 	TArray<FVehiclePaintOption> PaintOptions;
