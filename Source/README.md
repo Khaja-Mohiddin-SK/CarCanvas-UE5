@@ -2,13 +2,9 @@
 
 Keeping app state, vehicle data, and UI updates separated in C++ instead of mixed together inside Blueprints makes it easy to add new vehicles, options, or UI screens without breaking existing features.
 
-```mermaid
-flowchart TD
-    UI["UI (UMG Widget)"] <-->|"Actions & updates"| Sub["UVehicleConfiguratorSubsystem"]
-    DA["UVehicleConfigDataAsset"] -->|"Vehicle catalog"| Sub
-    Sub -->|"Events"| Actor["AVehicleShowcaseActor"]
-    Sub -->|"Events"| Pawn["AVehicleOrbitPawn"]
-```
+<p align="center">
+  <img src="../docs/media/cpp-architecture.png" alt="CarCanvas-UE5 C++ Architecture Diagram" width="100%">
+</p>
 
 ## Core Modules
 
